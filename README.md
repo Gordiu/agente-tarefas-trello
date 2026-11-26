@@ -4,7 +4,8 @@ Agente de IA em Python, feito com o **Google ADK** e o **Gemini**, que organiza 
 
 Projeto do desafio **"Criando um Agente para Automatizar um Fluxo de Trabalho"** da DIO, baseado no [agent04 do repositório da DIO](https://github.com/digitalinnovationone/agent-carbon-footprint/tree/main/agents/agent04).
 
-![Conversa no adk web ao lado do quadro](docs/img/demo.png)
+<!-- Print da conversa no adk web ao lado do quadro: salve em docs/img/demo.png e troque este comentário por:
+![Conversa no adk web ao lado do quadro](docs/img/demo.png) -->
 
 ## O que o agente faz
 
@@ -30,7 +31,7 @@ agente-tarefas-trello/
 │   └── .env.exemplo      # modelo das credenciais
 ├── docs/
 │   ├── guia-trello.md    # passo a passo da chave, segredo e token
-│   └── img/demo.png
+│   └── img/              # prints da demonstração
 ├── tests/test_tools.py   # testes com Trello falso
 ├── requirements.txt
 └── .gitignore            # .env fica fora do Git
